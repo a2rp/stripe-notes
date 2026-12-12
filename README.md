@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 13 of 67 chapters complete. Chapters 001–013 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 14 of 67 chapters complete. Chapters 001–014 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -41,7 +41,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 011 | [Understand payment methods and reuse](chapters/011-understand-payment-methods-and-reuse.md) | Complete |
 | 012 | [Process payments with PaymentIntents](chapters/012-process-payments-with-paymentintents.md) | Complete |
 | 013 | [Build hosted checkout with Checkout Sessions](chapters/013-build-hosted-checkout-with-checkout-sessions.md) | Complete |
-| 014 | [Use Stripe.js safely in the browser](chapters/014-use-stripejs-securely-in-the-browser.md) | Planned |
+| 014 | [Use Stripe.js safely in the browser](chapters/014-use-stripejs-securely-in-the-browser.md) | Complete |
 | 015 | [Build custom checkout with the Payment Element](chapters/015-build-custom-checkout-with-the-payment-element.md) | Planned |
 | 016 | [Confirm payments and handle client-side states](chapters/016-confirm-payments-and-handle-client-side-states.md) | Planned |
 | 017 | [Save payment details with SetupIntents](chapters/017-save-payment-details-with-setupintents.md) | Planned |
