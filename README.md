@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 43 of 67 chapters complete. Chapters 001–043 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 44 of 67 chapters complete. Chapters 001–044 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -71,7 +71,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 041 | [Build usage-based and metered billing](chapters/041-build-usage-based-and-metered-billing.md) | Complete |
 | 042 | [Calculate and collect tax with Stripe Tax](chapters/042-calculate-and-collect-tax-with-stripe-tax.md) | Complete |
 | 043 | [Understand Stripe Connect for platforms and marketplaces](chapters/043-understand-stripe-connect-for-platforms-and-marketplaces.md) | Complete |
-| 044 | [Onboard and verify connected accounts](chapters/044-onboard-and-verify-connected-accounts.md) | Planned |
+| 044 | [Onboard and verify connected accounts](chapters/044-onboard-and-verify-connected-accounts.md) | Complete |
 | 045 | [Choose direct, destination, and separate charge flows](chapters/045-choose-direct-destination-and-separate-charge-flows.md) | Planned |
 | 046 | [Manage application fees, transfers, and payouts](chapters/046-manage-application-fees-transfers-and-payouts.md) | Planned |
 | 047 | [Handle Connect webhooks and account context](chapters/047-handle-connect-webhooks-and-account-context.md) | Planned |
