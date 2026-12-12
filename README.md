@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 26 of 67 chapters complete. Chapters 001–026 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 27 of 67 chapters complete. Chapters 001–027 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -54,7 +54,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 024 | [Choose and enable local payment methods](chapters/024-choose-and-enable-local-payment-methods.md) | Complete |
 | 025 | [Support digital wallets and express checkout](chapters/025-support-digital-wallets-and-express-checkout.md) | Complete |
 | 026 | [Understand webhooks and event-driven payment workflows](chapters/026-understand-webhooks-and-event-driven-payment-workflows.md) | Complete |
-| 027 | [Verify webhook signatures and secure endpoints](chapters/027-verify-webhook-signatures-and-secure-endpoints.md) | Planned |
+| 027 | [Verify webhook signatures and secure endpoints](chapters/027-verify-webhook-signatures-and-secure-endpoints.md) | Complete |
 | 028 | [Process events idempotently and handle event order](chapters/028-process-events-idempotently-and-handle-event-order.md) | Planned |
 | 029 | [Recover from webhook retries and delivery failures](chapters/029-recover-from-webhook-retries-and-delivery-failures.md) | Planned |
 | 030 | [Use Stripe CLI for development and testing](chapters/030-use-stripe-cli-for-development-and-testing.md) | Planned |
