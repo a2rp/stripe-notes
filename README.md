@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 4 of 67 chapters complete. Chapters 001–004 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 5 of 67 chapters complete. Chapters 001–005 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -32,7 +32,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 002 | [How an online payment moves from checkout to payout](chapters/002-how-an-online-payment-moves-from-checkout-to-payout.md) | Complete |
 | 003 | [Stripe account, business details, and merchant readiness](chapters/003-stripe-account-business-details-and-merchant-readiness.md) | Complete |
 | 004 | [Explore the Stripe Dashboard and Workbench](chapters/004-explore-the-stripe-dashboard-and-workbench.md) | Complete |
-| 005 | [Test mode, live mode, and sandbox boundaries](chapters/005-test-mode-live-mode-and-sandbox-boundaries.md) | Planned |
+| 005 | [Test mode, live mode, and sandbox boundaries](chapters/005-test-mode-live-mode-and-sandbox-boundaries.md) | Complete |
 | 006 | [API keys, secrets, and environment configuration](chapters/006-api-keys-secrets-and-environment-configuration.md) | Planned |
 | 007 | [Stripe API, SDKs, requests, and API versioning](chapters/007-stripe-api-sdks-requests-and-api-versioning.md) | Planned |
 | 008 | [Understand Stripe objects, identifiers, and metadata](chapters/008-understand-stripe-objects-identifiers-and-metadata.md) | Planned |
