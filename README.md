@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 16 of 67 chapters complete. Chapters 001–016 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 17 of 67 chapters complete. Chapters 001–017 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -44,7 +44,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 014 | [Use Stripe.js safely in the browser](chapters/014-use-stripejs-securely-in-the-browser.md) | Complete |
 | 015 | [Build custom checkout with the Payment Element](chapters/015-build-custom-checkout-with-the-payment-element.md) | Complete |
 | 016 | [Confirm payments and handle client-side states](chapters/016-confirm-payments-and-handle-client-side-states.md) | Complete |
-| 017 | [Save payment details with SetupIntents](chapters/017-save-payment-details-with-setupintents.md) | Planned |
+| 017 | [Save payment details with SetupIntents](chapters/017-save-payment-details-with-setupintents.md) | Complete |
 | 018 | [Create no-code checkouts with Payment Links](chapters/018-create-no-code-checkouts-with-payment-links.md) | Planned |
 | 019 | [Design a safe backend payment integration](chapters/019-design-a-safe-backend-payment-integration.md) | Planned |
 | 020 | [Connect Stripe payments to your own order database](chapters/020-connect-stripe-payments-to-your-own-order-database.md) | Planned |
