@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 11 of 67 chapters complete. Chapters 001–011 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 12 of 67 chapters complete. Chapters 001–012 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -39,7 +39,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 009 | [Model products, prices, and catalogs](chapters/009-model-products-prices-and-catalogs.md) | Complete |
 | 010 | [Create and manage customer records](chapters/010-create-and-manage-customer-records.md) | Complete |
 | 011 | [Understand payment methods and reuse](chapters/011-understand-payment-methods-and-reuse.md) | Complete |
-| 012 | [Process payments with PaymentIntents](chapters/012-process-payments-with-paymentintents.md) | Planned |
+| 012 | [Process payments with PaymentIntents](chapters/012-process-payments-with-paymentintents.md) | Complete |
 | 013 | [Build hosted checkout with Checkout Sessions](chapters/013-build-hosted-checkout-with-checkout-sessions.md) | Planned |
 | 014 | [Use Stripe.js safely in the browser](chapters/014-use-stripejs-securely-in-the-browser.md) | Planned |
 | 015 | [Build custom checkout with the Payment Element](chapters/015-build-custom-checkout-with-the-payment-element.md) | Planned |
