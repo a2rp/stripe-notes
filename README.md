@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 1 of 67 chapters complete. Chapter 001 is ready; the remaining chapters are planned placeholders.
+> **Course status:** 2 of 67 chapters complete. Chapters 001–002 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -29,7 +29,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | # | Chapter | Status |
 |---:|---|---|
 | 001 | [Stripe and the online payments ecosystem](chapters/001-stripe-and-the-online-payments-ecosystem.md) | Complete |
-| 002 | [How an online payment moves from checkout to payout](chapters/002-how-an-online-payment-moves-from-checkout-to-payout.md) | Planned |
+| 002 | [How an online payment moves from checkout to payout](chapters/002-how-an-online-payment-moves-from-checkout-to-payout.md) | Complete |
 | 003 | [Stripe account, business details, and merchant readiness](chapters/003-stripe-account-business-details-and-merchant-readiness.md) | Planned |
 | 004 | [Explore the Stripe Dashboard and Workbench](chapters/004-explore-the-stripe-dashboard-and-workbench.md) | Planned |
 | 005 | [Test mode, live mode, and sandbox boundaries](chapters/005-test-mode-live-mode-and-sandbox-boundaries.md) | Planned |
