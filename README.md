@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 41 of 67 chapters complete. Chapters 001–041 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 42 of 67 chapters complete. Chapters 001–042 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -69,7 +69,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 039 | [Apply coupons, promotion codes, and discounts](chapters/039-apply-coupons-promotion-codes-and-discounts.md) | Complete |
 | 040 | [Enable self-service with the Customer Portal](chapters/040-enable-self-service-with-the-customer-portal.md) | Complete |
 | 041 | [Build usage-based and metered billing](chapters/041-build-usage-based-and-metered-billing.md) | Complete |
-| 042 | [Calculate and collect tax with Stripe Tax](chapters/042-calculate-and-collect-tax-with-stripe-tax.md) | Planned |
+| 042 | [Calculate and collect tax with Stripe Tax](chapters/042-calculate-and-collect-tax-with-stripe-tax.md) | Complete |
 | 043 | [Understand Stripe Connect for platforms and marketplaces](chapters/043-understand-stripe-connect-for-platforms-and-marketplaces.md) | Planned |
 | 044 | [Onboard and verify connected accounts](chapters/044-onboard-and-verify-connected-accounts.md) | Planned |
 | 045 | [Choose direct, destination, and separate charge flows](chapters/045-choose-direct-destination-and-separate-charge-flows.md) | Planned |
