@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 34 of 67 chapters complete. Chapters 001–034 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 35 of 67 chapters complete. Chapters 001–035 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -62,7 +62,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 032 | [Manage disputes and chargebacks](chapters/032-manage-disputes-and-chargebacks.md) | Complete |
 | 033 | [Reduce fraud with Stripe Radar](chapters/033-reduce-fraud-with-stripe-radar.md) | Complete |
 | 034 | [Understand Stripe Billing and subscription models](chapters/034-understand-stripe-billing-and-subscription-models.md) | Complete |
-| 035 | [Create subscriptions and collect recurring payments](chapters/035-create-subscriptions-and-collect-recurring-payments.md) | Planned |
+| 035 | [Create subscriptions and collect recurring payments](chapters/035-create-subscriptions-and-collect-recurring-payments.md) | Complete |
 | 036 | [Handle subscription status and lifecycle events](chapters/036-handle-subscription-status-and-lifecycle-events.md) | Planned |
 | 037 | [Manage trials, proration, upgrades, and cancellations](chapters/037-manage-trials-proration-upgrades-and-cancellations.md) | Planned |
 | 038 | [Create invoices and understand invoice states](chapters/038-create-invoices-and-understand-invoice-states.md) | Planned |
