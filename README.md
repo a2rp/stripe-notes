@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 50 of 67 chapters complete. Chapters 001–050 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 51 of 67 chapters complete. Chapters 001–051 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -78,7 +78,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 048 | [Design Connect platform risk and compliance controls](chapters/048-design-connect-platform-risk-and-compliance-controls.md) | Complete |
 | 049 | [Accept in-person payments with Stripe Terminal](chapters/049-accept-in-person-payments-with-stripe-terminal.md) | Complete |
 | 050 | [Reconcile balances, transactions, and payouts](chapters/050-reconcile-balances-transactions-and-payouts.md) | Complete |
-| 051 | [Use reports for financial operations](chapters/051-use-reports-for-financial-operations.md) | Planned |
+| 051 | [Use reports for financial operations](chapters/051-use-reports-for-financial-operations.md) | Complete |
 | 052 | [Test payment scenarios with test data and test cards](chapters/052-test-payment-scenarios-with-test-data-and-test-cards.md) | Planned |
 | 053 | [Write automated tests for Stripe integrations](chapters/053-write-automated-tests-for-stripe-integrations.md) | Planned |
 | 054 | [Understand PCI scope and protect cardholder data](chapters/054-understand-pci-scope-and-protect-cardholder-data.md) | Planned |
