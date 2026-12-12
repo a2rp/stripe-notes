@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 30 of 67 chapters complete. Chapters 001–030 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 31 of 67 chapters complete. Chapters 001–031 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -58,7 +58,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 028 | [Process events idempotently and handle event order](chapters/028-process-events-idempotently-and-handle-event-order.md) | Complete |
 | 029 | [Recover from webhook retries and delivery failures](chapters/029-recover-from-webhook-retries-and-delivery-failures.md) | Complete |
 | 030 | [Use Stripe CLI for development and testing](chapters/030-use-stripe-cli-for-development-and-testing.md) | Complete |
-| 031 | [Issue full and partial refunds](chapters/031-issue-full-and-partial-refunds.md) | Planned |
+| 031 | [Issue full and partial refunds](chapters/031-issue-full-and-partial-refunds.md) | Complete |
 | 032 | [Manage disputes and chargebacks](chapters/032-manage-disputes-and-chargebacks.md) | Planned |
 | 033 | [Reduce fraud with Stripe Radar](chapters/033-reduce-fraud-with-stripe-radar.md) | Planned |
 | 034 | [Understand Stripe Billing and subscription models](chapters/034-understand-stripe-billing-and-subscription-models.md) | Planned |
