@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 22 of 67 chapters complete. Chapters 001–022 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 23 of 67 chapters complete. Chapters 001–023 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -50,7 +50,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 020 | [Connect Stripe payments to your own order database](chapters/020-connect-stripe-payments-to-your-own-order-database.md) | Complete |
 | 021 | [Use idempotency and safe retry patterns](chapters/021-use-idempotency-and-safe-retry-patterns.md) | Complete |
 | 022 | [Handle API errors, declines, and payment failures](chapters/022-handle-api-errors-declines-and-payment-failures.md) | Complete |
-| 023 | [Support 3DS and Strong Customer Authentication](chapters/023-support-3ds-and-strong-customer-authentication.md) | Planned |
+| 023 | [Support 3DS and Strong Customer Authentication](chapters/023-support-3ds-and-strong-customer-authentication.md) | Complete |
 | 024 | [Choose and enable local payment methods](chapters/024-choose-and-enable-local-payment-methods.md) | Planned |
 | 025 | [Support digital wallets and express checkout](chapters/025-support-digital-wallets-and-express-checkout.md) | Planned |
 | 026 | [Understand webhooks and event-driven payment workflows](chapters/026-understand-webhooks-and-event-driven-payment-workflows.md) | Planned |
