@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 45 of 67 chapters complete. Chapters 001–045 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 46 of 67 chapters complete. Chapters 001–046 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -73,7 +73,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 043 | [Understand Stripe Connect for platforms and marketplaces](chapters/043-understand-stripe-connect-for-platforms-and-marketplaces.md) | Complete |
 | 044 | [Onboard and verify connected accounts](chapters/044-onboard-and-verify-connected-accounts.md) | Complete |
 | 045 | [Choose direct, destination, and separate charge flows](chapters/045-choose-direct-destination-and-separate-charge-flows.md) | Complete |
-| 046 | [Manage application fees, transfers, and payouts](chapters/046-manage-application-fees-transfers-and-payouts.md) | Planned |
+| 046 | [Manage application fees, transfers, and payouts](chapters/046-manage-application-fees-transfers-and-payouts.md) | Complete |
 | 047 | [Handle Connect webhooks and account context](chapters/047-handle-connect-webhooks-and-account-context.md) | Planned |
 | 048 | [Design Connect platform risk and compliance controls](chapters/048-design-connect-platform-risk-and-compliance-controls.md) | Planned |
 | 049 | [Accept in-person payments with Stripe Terminal](chapters/049-accept-in-person-payments-with-stripe-terminal.md) | Planned |
