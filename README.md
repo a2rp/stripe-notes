@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 19 of 67 chapters complete. Chapters 001–019 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 20 of 67 chapters complete. Chapters 001–020 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -47,7 +47,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 017 | [Save payment details with SetupIntents](chapters/017-save-payment-details-with-setupintents.md) | Complete |
 | 018 | [Create no-code checkouts with Payment Links](chapters/018-create-no-code-checkouts-with-payment-links.md) | Complete |
 | 019 | [Design a safe backend payment integration](chapters/019-design-a-safe-backend-payment-integration.md) | Complete |
-| 020 | [Connect Stripe payments to your own order database](chapters/020-connect-stripe-payments-to-your-own-order-database.md) | Planned |
+| 020 | [Connect Stripe payments to your own order database](chapters/020-connect-stripe-payments-to-your-own-order-database.md) | Complete |
 | 021 | [Use idempotency and safe retry patterns](chapters/021-use-idempotency-and-safe-retry-patterns.md) | Planned |
 | 022 | [Handle API errors, declines, and payment failures](chapters/022-handle-api-errors-declines-and-payment-failures.md) | Planned |
 | 023 | [Support 3DS and Strong Customer Authentication](chapters/023-support-3ds-and-strong-customer-authentication.md) | Planned |
