@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 59 of 67 chapters complete. Chapters 001–059 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 60 of 67 chapters complete. Chapters 001–060 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -87,7 +87,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 057 | [Prepare a Stripe integration for production](chapters/057-prepare-a-stripe-integration-for-production.md) | Complete |
 | 058 | [Monitor payments, events, and integration health](chapters/058-monitor-payments-events-and-integration-health.md) | Complete |
 | 059 | [Support customers and investigate payment issues](chapters/059-support-customers-and-investigate-payment-issues.md) | Complete |
-| 060 | [Support currencies, regions, and localized checkout](chapters/060-support-currencies-regions-and-localized-checkout.md) | Planned |
+| 060 | [Support currencies, regions, and localized checkout](chapters/060-support-currencies-regions-and-localized-checkout.md) | Complete |
 | 061 | [Explore advanced Stripe products and integration boundaries](chapters/061-explore-advanced-stripe-products-and-integration-boundaries.md) | Planned |
 | 062 | [Capstone: Build an online store checkout](chapters/062-capstone-build-an-online-store-checkout.md) | Planned |
 | 063 | [Capstone: Build a recurring SaaS billing flow](chapters/063-capstone-build-a-recurring-saas-billing-flow.md) | Planned |
