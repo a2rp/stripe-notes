@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 48 of 67 chapters complete. Chapters 001–048 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 49 of 67 chapters complete. Chapters 001–049 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -76,7 +76,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 046 | [Manage application fees, transfers, and payouts](chapters/046-manage-application-fees-transfers-and-payouts.md) | Complete |
 | 047 | [Handle Connect webhooks and account context](chapters/047-handle-connect-webhooks-and-account-context.md) | Complete |
 | 048 | [Design Connect platform risk and compliance controls](chapters/048-design-connect-platform-risk-and-compliance-controls.md) | Complete |
-| 049 | [Accept in-person payments with Stripe Terminal](chapters/049-accept-in-person-payments-with-stripe-terminal.md) | Planned |
+| 049 | [Accept in-person payments with Stripe Terminal](chapters/049-accept-in-person-payments-with-stripe-terminal.md) | Complete |
 | 050 | [Reconcile balances, transactions, and payouts](chapters/050-reconcile-balances-transactions-and-payouts.md) | Planned |
 | 051 | [Use reports for financial operations](chapters/051-use-reports-for-financial-operations.md) | Planned |
 | 052 | [Test payment scenarios with test data and test cards](chapters/052-test-payment-scenarios-with-test-data-and-test-cards.md) | Planned |
