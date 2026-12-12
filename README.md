@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 6 of 67 chapters complete. Chapters 001–006 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 7 of 67 chapters complete. Chapters 001–007 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -34,7 +34,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 004 | [Explore the Stripe Dashboard and Workbench](chapters/004-explore-the-stripe-dashboard-and-workbench.md) | Complete |
 | 005 | [Test mode, live mode, and sandbox boundaries](chapters/005-test-mode-live-mode-and-sandbox-boundaries.md) | Complete |
 | 006 | [API keys, secrets, and environment configuration](chapters/006-api-keys-secrets-and-environment-configuration.md) | Complete |
-| 007 | [Stripe API, SDKs, requests, and API versioning](chapters/007-stripe-api-sdks-requests-and-api-versioning.md) | Planned |
+| 007 | [Stripe API, SDKs, requests, and API versioning](chapters/007-stripe-api-sdks-requests-and-api-versioning.md) | Complete |
 | 008 | [Understand Stripe objects, identifiers, and metadata](chapters/008-understand-stripe-objects-identifiers-and-metadata.md) | Planned |
 | 009 | [Model products, prices, and catalogs](chapters/009-model-products-prices-and-catalogs.md) | Planned |
 | 010 | [Create and manage customer records](chapters/010-create-and-manage-customer-records.md) | Planned |
