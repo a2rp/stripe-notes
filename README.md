@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 24 of 67 chapters complete. Chapters 001–024 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 25 of 67 chapters complete. Chapters 001–025 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -52,7 +52,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 022 | [Handle API errors, declines, and payment failures](chapters/022-handle-api-errors-declines-and-payment-failures.md) | Complete |
 | 023 | [Support 3DS and Strong Customer Authentication](chapters/023-support-3ds-and-strong-customer-authentication.md) | Complete |
 | 024 | [Choose and enable local payment methods](chapters/024-choose-and-enable-local-payment-methods.md) | Complete |
-| 025 | [Support digital wallets and express checkout](chapters/025-support-digital-wallets-and-express-checkout.md) | Planned |
+| 025 | [Support digital wallets and express checkout](chapters/025-support-digital-wallets-and-express-checkout.md) | Complete |
 | 026 | [Understand webhooks and event-driven payment workflows](chapters/026-understand-webhooks-and-event-driven-payment-workflows.md) | Planned |
 | 027 | [Verify webhook signatures and secure endpoints](chapters/027-verify-webhook-signatures-and-secure-endpoints.md) | Planned |
 | 028 | [Process events idempotently and handle event order](chapters/028-process-events-idempotently-and-handle-event-order.md) | Planned |
