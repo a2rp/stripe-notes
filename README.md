@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 9 of 67 chapters complete. Chapters 001–009 are ready; the remaining chapters are planned placeholders.
+> **Course status:** 10 of 67 chapters complete. Chapters 001–010 are ready; the remaining chapters are planned placeholders.
 
 ## Who this course is for
 
@@ -37,7 +37,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 007 | [Stripe API, SDKs, requests, and API versioning](chapters/007-stripe-api-sdks-requests-and-api-versioning.md) | Complete |
 | 008 | [Understand Stripe objects, identifiers, and metadata](chapters/008-understand-stripe-objects-identifiers-and-metadata.md) | Complete |
 | 009 | [Model products, prices, and catalogs](chapters/009-model-products-prices-and-catalogs.md) | Complete |
-| 010 | [Create and manage customer records](chapters/010-create-and-manage-customer-records.md) | Planned |
+| 010 | [Create and manage customer records](chapters/010-create-and-manage-customer-records.md) | Complete |
 | 011 | [Understand payment methods and reuse](chapters/011-understand-payment-methods-and-reuse.md) | Planned |
 | 012 | [Process payments with PaymentIntents](chapters/012-process-payments-with-paymentintents.md) | Planned |
 | 013 | [Build hosted checkout with Checkout Sessions](chapters/013-build-hosted-checkout-with-checkout-sessions.md) | Planned |
