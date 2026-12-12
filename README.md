@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on course for building and operating payment integrations with Stripe. The chapters move from payment concepts and a first safe integration to webhooks, subscriptions, marketplaces, testing, security, and production operations. Each completed chapter includes clear explanations, working examples, practice questions with answers, and a solved challenge.
 
-> **Course status:** 66 of 67 chapters complete. Chapters 001–066 are ready; the remaining chapter is a planned placeholder.
+> **Course status:** 67 of 67 chapters complete. All chapters are ready.
 
 ## Who this course is for
 
@@ -94,7 +94,7 @@ The course distinguishes **your application order** from **Stripe payment object
 | 064 | [Capstone: Design a marketplace with Connect](chapters/064-capstone-design-a-marketplace-with-connect.md) | Complete |
 | 065 | [Troubleshoot common Stripe integration problems](chapters/065-troubleshoot-common-stripe-integration-problems.md) | Complete |
 | 066 | [Manage API version upgrades and documentation changes](chapters/066-manage-api-version-upgrades-and-documentation-changes.md) | Complete |
-| 067 | [Glossary, final review, and practice challenges](chapters/067-glossary-final-review-and-practice-challenges.md) | Planned |
+| 067 | [Glossary, final review, and practice challenges](chapters/067-glossary-final-review-and-practice-challenges.md) | Complete |
 
 ## Learning projects
 
